@@ -30,17 +30,60 @@ class Noor : Progam3
     {
         System.Console.WriteLine("HELOOOOOOOOOOOOOOOOO");
     }
-    
-    }
+
+}
 
 class Pro
+{
+     void Main()
+    {
+
+        Noor no = new Noor();
+        no.ImInsha();
+        Noor no1 = new Noor();
+        no1.Helloeeee();
+    }
+}
+
+
+// _______________________________________________________________________-
+// MULTIPLE-INTERFACES
+// TO CREATE MULTIPLE INTERFACE WE CAN SEPRATE THEM VIA A SIMPLE COMMA
+
+
+interface p1
+{
+    void p1Method();
+}
+interface p2
+{
+    void p2Method();
+
+}
+
+class p3 : p1, p2
+{
+
+    public void p1Method()
+    {
+System.Console.WriteLine("I'm from interface p1");
+
+    }
+     public void p2Method()
+    {
+System.Console.WriteLine("I'm from interface p2");
+
+
+    }
+}
+
+class p4
 {
     static void Main()
     {
         
-        Noor no = new Noor();
-        no.ImInsha();
-         Noor no1 = new Noor();
-        no1.Helloeeee();
+        p3 no2 = new p3();
+        no2.p1Method();
+        no2.p2Method();
     }
 }
